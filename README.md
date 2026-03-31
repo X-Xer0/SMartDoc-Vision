@@ -251,21 +251,6 @@ Through this project, I learned how to connect multiple computer vision ideas in
 
 ---
 
-## Suggested Git Commit Plan
-
-To make the GitHub repository look like a genuine development process, push in stages such as:
-
-1. `init: create project structure and requirements`
-2. `feat: add preprocessing and edge detection pipeline`
-3. `feat: add contour-based document detection`
-4. `feat: add perspective transform and scanned output`
-5. `feat: add pdf export and sample inputs`
-6. `docs: add README and project report`
-7. `feat: add streamlit demo app`
-8. `refactor: clean code and improve comments`
-
----
-
 ## Author
 
 Prepared as a BYOP capstone project for the **Computer Vision** course.
